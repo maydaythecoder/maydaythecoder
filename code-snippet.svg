@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="402" viewBox="0 0 820 402">
 <rect x="0.5" y="0.5" width="819" height="401" rx="6" fill="#0d1117" stroke="#30363d"/>
 <text x="20" y="32" fill="#58a6ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="17" font-weight="600">Code snippet of the day</text>
-<text x="20" y="54" fill="#6e7681" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">maydaythecoder/Crime · tests/test_download_scripts.py · L167–182 · Python</text>
+<text x="20" y="54" fill="#6e7681" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">maydaythecoder/HRM · data/dataset.py · L64–79 · Python</text>
 <line x1="0" x2="820" y1="66" y2="66" stroke="#30363d"/>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" style="white-space:pre">
-<text x="50" y="91" fill="#6e7681" text-anchor="end">167</text>
-<text x="64" y="91" fill="#c9d1d9" xml:space="preserve"><tspan fill="#ff7b72">def</tspan> test_ons_scraper(tmp_path, monkeypatch):</text>
-<text x="50" y="110" fill="#6e7681" text-anchor="end">168</text>
-<text x="64" y="110" fill="#c9d1d9" xml:space="preserve">    scraper = ONSCrimeScraper()</text>
-<text x="50" y="129" fill="#6e7681" text-anchor="end">169</text>
-<text x="64" y="129" fill="#c9d1d9" xml:space="preserve">    scraper.output_path = tmp_path / <tspan fill="#a5d6ff">"ons.csv"</tspan></text>
-<text x="50" y="148" fill="#6e7681" text-anchor="end">170</text>
-<text x="64" y="148" fill="#c9d1d9" xml:space="preserve">    html = <tspan fill="#a5d6ff">'&lt;a href="/download?format=csv&amp;something"&gt;Download&lt;/a&gt;'</tspan></text>
-<text x="50" y="167" fill="#6e7681" text-anchor="end">171</text>
-<text x="64" y="167" fill="#c9d1d9" xml:space="preserve"></text>
-<text x="50" y="186" fill="#6e7681" text-anchor="end">172</text>
-<text x="64" y="186" fill="#c9d1d9" xml:space="preserve">    <tspan fill="#ff7b72">def</tspan> fake_get(url, *args, **kwargs):</text>
-<text x="50" y="205" fill="#6e7681" text-anchor="end">173</text>
-<text x="64" y="205" fill="#c9d1d9" xml:space="preserve">        <tspan fill="#ff7b72">if</tspan> <tspan fill="#a5d6ff">"download?format=csv"</tspan> <tspan fill="#ff7b72">in</tspan> url:</text>
-<text x="50" y="224" fill="#6e7681" text-anchor="end">174</text>
-<text x="64" y="224" fill="#c9d1d9" xml:space="preserve">            <tspan fill="#ff7b72">return</tspan> DummyResponse(iter_chunks=[b<tspan fill="#a5d6ff">"code,value"</tspan>], content=b<tspan fill="#a5d6ff">"code,value"</tspan>)</text>
-<text x="50" y="243" fill="#6e7681" text-anchor="end">175</text>
-<text x="64" y="243" fill="#c9d1d9" xml:space="preserve">        <tspan fill="#ff7b72">return</tspan> DummyResponse(text=html)</text>
-<text x="50" y="262" fill="#6e7681" text-anchor="end">176</text>
-<text x="64" y="262" fill="#c9d1d9" xml:space="preserve"></text>
-<text x="50" y="281" fill="#6e7681" text-anchor="end">177</text>
-<text x="64" y="281" fill="#c9d1d9" xml:space="preserve">    monkeypatch.setattr(scraper.session, <tspan fill="#a5d6ff">"get"</tspan>, fake_get)</text>
-<text x="50" y="300" fill="#6e7681" text-anchor="end">178</text>
-<text x="64" y="300" fill="#c9d1d9" xml:space="preserve">    scraper.run()</text>
-<text x="50" y="319" fill="#6e7681" text-anchor="end">179</text>
-<text x="64" y="319" fill="#c9d1d9" xml:space="preserve">    assert scraper.output_path.exists()</text>
-<text x="50" y="338" fill="#6e7681" text-anchor="end">180</text>
-<text x="64" y="338" fill="#c9d1d9" xml:space="preserve"></text>
-<text x="50" y="357" fill="#6e7681" text-anchor="end">181</text>
+<text x="50" y="91" fill="#6e7681" text-anchor="end">64</text>
+<text x="64" y="91" fill="#c9d1d9" xml:space="preserve">            f<tspan fill="#a5d6ff">"Relations length ({len(self.relations)}) must match observations length (…</tspan></text>
+<text x="50" y="110" fill="#6e7681" text-anchor="end">65</text>
+<text x="64" y="110" fill="#c9d1d9" xml:space="preserve">        )</text>
+<text x="50" y="129" fill="#6e7681" text-anchor="end">66</text>
+<text x="64" y="129" fill="#c9d1d9" xml:space="preserve"></text>
+<text x="50" y="148" fill="#6e7681" text-anchor="end">67</text>
+<text x="64" y="148" fill="#c9d1d9" xml:space="preserve">    <tspan fill="#ff7b72">if</tspan> (</text>
+<text x="50" y="167" fill="#6e7681" text-anchor="end">68</text>
+<text x="64" y="167" fill="#c9d1d9" xml:space="preserve">        <tspan fill="#ff7b72">self</tspan>.conclusions <tspan fill="#ff7b72">is</tspan> <tspan fill="#ff7b72">not</tspan> <tspan fill="#ff7b72">None</tspan></text>
+<text x="50" y="186" fill="#6e7681" text-anchor="end">69</text>
+<text x="64" y="186" fill="#c9d1d9" xml:space="preserve">        <tspan fill="#ff7b72">and</tspan> len(<tspan fill="#ff7b72">self</tspan>.conclusions) != len(<tspan fill="#ff7b72">self</tspan>.observations)</text>
+<text x="50" y="205" fill="#6e7681" text-anchor="end">70</text>
+<text x="64" y="205" fill="#c9d1d9" xml:space="preserve">    ):</text>
+<text x="50" y="224" fill="#6e7681" text-anchor="end">71</text>
+<text x="64" y="224" fill="#c9d1d9" xml:space="preserve">        <tspan fill="#ff7b72">raise</tspan> ValueError(</text>
+<text x="50" y="243" fill="#6e7681" text-anchor="end">72</text>
+<text x="64" y="243" fill="#c9d1d9" xml:space="preserve">            f<tspan fill="#a5d6ff">"Conclusions length ({len(self.conclusions)}) must match observations leng…</tspan></text>
+<text x="50" y="262" fill="#6e7681" text-anchor="end">73</text>
+<text x="64" y="262" fill="#c9d1d9" xml:space="preserve">        )</text>
+<text x="50" y="281" fill="#6e7681" text-anchor="end">74</text>
+<text x="64" y="281" fill="#c9d1d9" xml:space="preserve"></text>
+<text x="50" y="300" fill="#6e7681" text-anchor="end">75</text>
+<text x="64" y="300" fill="#c9d1d9" xml:space="preserve"><tspan fill="#ff7b72">def</tspan> __len__(<tspan fill="#ff7b72">self</tspan>) -&gt; int:</text>
+<text x="50" y="319" fill="#6e7681" text-anchor="end">76</text>
+<text x="64" y="319" fill="#c9d1d9" xml:space="preserve">    <tspan fill="#a5d6ff">""</tspan><tspan fill="#a5d6ff">"Return the number of samples in the dataset."</tspan><tspan fill="#a5d6ff">""</tspan></text>
+<text x="50" y="338" fill="#6e7681" text-anchor="end">77</text>
+<text x="64" y="338" fill="#c9d1d9" xml:space="preserve">    <tspan fill="#ff7b72">return</tspan> len(<tspan fill="#ff7b72">self</tspan>.observations)</text>
+<text x="50" y="357" fill="#6e7681" text-anchor="end">78</text>
 <text x="64" y="357" fill="#c9d1d9" xml:space="preserve"></text>
-<text x="50" y="376" fill="#6e7681" text-anchor="end">182</text>
-<text x="64" y="376" fill="#c9d1d9" xml:space="preserve"><tspan fill="#ff7b72">def</tspan> test_nomis_scraper(tmp_path, monkeypatch):</text>
+<text x="50" y="376" fill="#6e7681" text-anchor="end">79</text>
+<text x="64" y="376" fill="#c9d1d9" xml:space="preserve"><tspan fill="#ff7b72">def</tspan> __getitem__(<tspan fill="#ff7b72">self</tspan>, idx: int) -&gt; Dict[str, Any]:</text>
 </g></svg>
