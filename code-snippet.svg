@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="402" viewBox="0 0 820 402">
 <rect x="0.5" y="0.5" width="819" height="401" rx="6" fill="#0d1117" stroke="#30363d"/>
 <text x="20" y="32" fill="#58a6ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="17" font-weight="600">Code snippet of the day</text>
-<text x="20" y="54" fill="#6e7681" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">maydaythecoder/charm · agent-terminal/server/server.go · L29–44 · Go</text>
+<text x="20" y="54" fill="#6e7681" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">maydaythecoder/qr · src/app/test/opengraph-image.tsx · L40–55 · TypeScript</text>
 <line x1="0" x2="820" y1="66" y2="66" stroke="#30363d"/>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" style="white-space:pre">
-<text x="50" y="91" fill="#6e7681" text-anchor="end">29</text>
-<text x="64" y="91" fill="#c9d1d9" xml:space="preserve">    }</text>
-<text x="50" y="110" fill="#6e7681" text-anchor="end">30</text>
-<text x="64" y="110" fill="#c9d1d9" xml:space="preserve">}</text>
-<text x="50" y="129" fill="#6e7681" text-anchor="end">31</text>
-<text x="64" y="129" fill="#c9d1d9" xml:space="preserve"></text>
-<text x="50" y="148" fill="#6e7681" text-anchor="end">32</text>
-<text x="64" y="148" fill="#c9d1d9" xml:space="preserve"><tspan fill="#8b949e">// teaHandler creates a Bubble Tea model for each SSH session</tspan></text>
-<text x="50" y="167" fill="#6e7681" text-anchor="end">33</text>
-<text x="64" y="167" fill="#c9d1d9" xml:space="preserve"><tspan fill="#ff7b72">func</tspan> (s *Server) teaHandler(sess ssh.Session) (tea.Model, []tea.ProgramOption) {</text>
-<text x="50" y="186" fill="#6e7681" text-anchor="end">34</text>
-<text x="64" y="186" fill="#c9d1d9" xml:space="preserve">    m := models.New()</text>
-<text x="50" y="205" fill="#6e7681" text-anchor="end">35</text>
-<text x="64" y="205" fill="#c9d1d9" xml:space="preserve">    </text>
-<text x="50" y="224" fill="#6e7681" text-anchor="end">36</text>
-<text x="64" y="224" fill="#c9d1d9" xml:space="preserve">    <tspan fill="#8b949e">// Create a wrapper that implements tea.Model</tspan></text>
-<text x="50" y="243" fill="#6e7681" text-anchor="end">37</text>
-<text x="64" y="243" fill="#c9d1d9" xml:space="preserve">    wrapper := &amp;ModelWrapper{</text>
-<text x="50" y="262" fill="#6e7681" text-anchor="end">38</text>
-<text x="64" y="262" fill="#c9d1d9" xml:space="preserve">        model:    m,</text>
-<text x="50" y="281" fill="#6e7681" text-anchor="end">39</text>
-<text x="64" y="281" fill="#c9d1d9" xml:space="preserve">        renderer: s.renderer,</text>
-<text x="50" y="300" fill="#6e7681" text-anchor="end">40</text>
-<text x="64" y="300" fill="#c9d1d9" xml:space="preserve">    }</text>
-<text x="50" y="319" fill="#6e7681" text-anchor="end">41</text>
-<text x="64" y="319" fill="#c9d1d9" xml:space="preserve">    </text>
-<text x="50" y="338" fill="#6e7681" text-anchor="end">42</text>
-<text x="64" y="338" fill="#c9d1d9" xml:space="preserve">    opts := []tea.ProgramOption{</text>
-<text x="50" y="357" fill="#6e7681" text-anchor="end">43</text>
-<text x="64" y="357" fill="#c9d1d9" xml:space="preserve">        tea.WithInput(sess),</text>
-<text x="50" y="376" fill="#6e7681" text-anchor="end">44</text>
-<text x="64" y="376" fill="#c9d1d9" xml:space="preserve">        tea.WithOutput(sess),</text>
+<text x="50" y="91" fill="#6e7681" text-anchor="end">40</text>
+<text x="64" y="91" fill="#c9d1d9" xml:space="preserve">    width: <tspan fill="#79c0ff">88</tspan>,</text>
+<text x="50" y="110" fill="#6e7681" text-anchor="end">41</text>
+<text x="64" y="110" fill="#c9d1d9" xml:space="preserve">    height: <tspan fill="#79c0ff">88</tspan>,</text>
+<text x="50" y="129" fill="#6e7681" text-anchor="end">42</text>
+<text x="64" y="129" fill="#c9d1d9" xml:space="preserve">    background: <tspan fill="#a5d6ff">'linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%)'</tspan>,</text>
+<text x="50" y="148" fill="#6e7681" text-anchor="end">43</text>
+<text x="64" y="148" fill="#c9d1d9" xml:space="preserve">    borderRadius: <tspan fill="#79c0ff">20</tspan>,</text>
+<text x="50" y="167" fill="#6e7681" text-anchor="end">44</text>
+<text x="64" y="167" fill="#c9d1d9" xml:space="preserve">    display: <tspan fill="#a5d6ff">'flex'</tspan>,</text>
+<text x="50" y="186" fill="#6e7681" text-anchor="end">45</text>
+<text x="64" y="186" fill="#c9d1d9" xml:space="preserve">    alignItems: <tspan fill="#a5d6ff">'center'</tspan>,</text>
+<text x="50" y="205" fill="#6e7681" text-anchor="end">46</text>
+<text x="64" y="205" fill="#c9d1d9" xml:space="preserve">    justifyContent: <tspan fill="#a5d6ff">'center'</tspan>,</text>
+<text x="50" y="224" fill="#6e7681" text-anchor="end">47</text>
+<text x="64" y="224" fill="#c9d1d9" xml:space="preserve">    boxShadow: <tspan fill="#a5d6ff">'0 10px 30px rgba(236,72,153,0.35)'</tspan>,</text>
+<text x="50" y="243" fill="#6e7681" text-anchor="end">48</text>
+<text x="64" y="243" fill="#c9d1d9" xml:space="preserve">  }}</text>
+<text x="50" y="262" fill="#6e7681" text-anchor="end">49</text>
+<text x="64" y="262" fill="#c9d1d9" xml:space="preserve">&gt;</text>
+<text x="50" y="281" fill="#6e7681" text-anchor="end">50</text>
+<text x="64" y="281" fill="#c9d1d9" xml:space="preserve">  &lt;svg width=<tspan fill="#a5d6ff">"42"</tspan> height=<tspan fill="#a5d6ff">"42"</tspan> viewBox=<tspan fill="#a5d6ff">"0 0 20 20"</tspan> fill=<tspan fill="#a5d6ff">"#fff"</tspan>&gt;</text>
+<text x="50" y="300" fill="#6e7681" text-anchor="end">51</text>
+<text x="64" y="300" fill="#c9d1d9" xml:space="preserve">    &lt;path d=<tspan fill="#a5d6ff">"M15 8a3 3 0 10-2.977-2.63l-4.94 2.47a3 3 0 100 4.319l4.94 2.47a3 3 0 10.89…</tspan></text>
+<text x="50" y="319" fill="#6e7681" text-anchor="end">52</text>
+<text x="64" y="319" fill="#c9d1d9" xml:space="preserve">  &lt;/svg&gt;</text>
+<text x="50" y="338" fill="#6e7681" text-anchor="end">53</text>
+<text x="64" y="338" fill="#c9d1d9" xml:space="preserve">&lt;/div&gt;</text>
+<text x="50" y="357" fill="#6e7681" text-anchor="end">54</text>
+<text x="64" y="357" fill="#c9d1d9" xml:space="preserve">&lt;div style={{ display: <tspan fill="#a5d6ff">'flex'</tspan>, flexDirection: <tspan fill="#a5d6ff">'column'</tspan> }}&gt;</text>
+<text x="50" y="376" fill="#6e7681" text-anchor="end">55</text>
+<text x="64" y="376" fill="#c9d1d9" xml:space="preserve">  &lt;div style={{ fontSize: <tspan fill="#79c0ff">48</tspan>, fontWeight: <tspan fill="#79c0ff">800</tspan>, letterSpacing: -<tspan fill="#79c0ff">0.5</tspan> }}&gt;QR Code Sharing&lt;/…</text>
 </g></svg>
