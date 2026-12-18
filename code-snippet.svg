@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="402" viewBox="0 0 820 402">
 <rect x="0.5" y="0.5" width="819" height="401" rx="6" fill="#0d1117" stroke="#30363d"/>
 <text x="20" y="32" fill="#58a6ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="17" font-weight="600">Code snippet of the day</text>
-<text x="20" y="54" fill="#6e7681" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">maydaythecoder/NextJS-Spring-Boot · frontend/src/components/common/Navbar.tsx · L32–47 · TypeScript</text>
+<text x="20" y="54" fill="#6e7681" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">maydaythecoder/automations-suite · setup-automations.js · L30–45 · JavaScript</text>
 <line x1="0" x2="820" y1="66" y2="66" stroke="#30363d"/>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" style="white-space:pre">
-<text x="50" y="91" fill="#6e7681" text-anchor="end">32</text>
-<text x="64" y="91" fill="#c9d1d9" xml:space="preserve">&lt;Link</text>
-<text x="50" y="110" fill="#6e7681" text-anchor="end">33</text>
-<text x="64" y="110" fill="#c9d1d9" xml:space="preserve">  href=<tspan fill="#a5d6ff">"/scouts"</tspan></text>
-<text x="50" y="129" fill="#6e7681" text-anchor="end">34</text>
-<text x="64" y="129" fill="#c9d1d9" xml:space="preserve">  className=<tspan fill="#a5d6ff">"text-sm font-medium text-slate-600 transition hover:text-slate-900"</tspan></text>
-<text x="50" y="148" fill="#6e7681" text-anchor="end">35</text>
-<text x="64" y="148" fill="#c9d1d9" xml:space="preserve">&gt;</text>
-<text x="50" y="167" fill="#6e7681" text-anchor="end">36</text>
-<text x="64" y="167" fill="#c9d1d9" xml:space="preserve">  Scouts</text>
-<text x="50" y="186" fill="#6e7681" text-anchor="end">37</text>
-<text x="64" y="186" fill="#c9d1d9" xml:space="preserve">&lt;/Link&gt;</text>
-<text x="50" y="205" fill="#6e7681" text-anchor="end">38</text>
-<text x="64" y="205" fill="#c9d1d9" xml:space="preserve">&lt;Link</text>
-<text x="50" y="224" fill="#6e7681" text-anchor="end">39</text>
-<text x="64" y="224" fill="#c9d1d9" xml:space="preserve">  href=<tspan fill="#a5d6ff">"/transfers"</tspan></text>
-<text x="50" y="243" fill="#6e7681" text-anchor="end">40</text>
-<text x="64" y="243" fill="#c9d1d9" xml:space="preserve">  className=<tspan fill="#a5d6ff">"text-sm font-medium text-slate-600 transition hover:text-slate-900"</tspan></text>
-<text x="50" y="262" fill="#6e7681" text-anchor="end">41</text>
-<text x="64" y="262" fill="#c9d1d9" xml:space="preserve">&gt;</text>
-<text x="50" y="281" fill="#6e7681" text-anchor="end">42</text>
-<text x="64" y="281" fill="#c9d1d9" xml:space="preserve">  Transfers</text>
-<text x="50" y="300" fill="#6e7681" text-anchor="end">43</text>
-<text x="64" y="300" fill="#c9d1d9" xml:space="preserve">&lt;/Link&gt;</text>
-<text x="50" y="319" fill="#6e7681" text-anchor="end">44</text>
-<text x="64" y="319" fill="#c9d1d9" xml:space="preserve">&lt;Link</text>
-<text x="50" y="338" fill="#6e7681" text-anchor="end">45</text>
-<text x="64" y="338" fill="#c9d1d9" xml:space="preserve">  href=<tspan fill="#a5d6ff">"/users/new"</tspan></text>
-<text x="50" y="357" fill="#6e7681" text-anchor="end">46</text>
-<text x="64" y="357" fill="#c9d1d9" xml:space="preserve">  className=<tspan fill="#a5d6ff">"inline-flex items-center justify-center rounded-lg bg-slate-900 px-3 py-1.…</tspan></text>
-<text x="50" y="376" fill="#6e7681" text-anchor="end">47</text>
-<text x="64" y="376" fill="#c9d1d9" xml:space="preserve">&gt;</text>
+<text x="50" y="91" fill="#6e7681" text-anchor="end">30</text>
+<text x="64" y="91" fill="#c9d1d9" xml:space="preserve">user_profile: {</text>
+<text x="50" y="110" fill="#6e7681" text-anchor="end">31</text>
+<text x="64" y="110" fill="#c9d1d9" xml:space="preserve">    name: <tspan fill="#a5d6ff">"muhyadinmohamed"</tspan>,</text>
+<text x="50" y="129" fill="#6e7681" text-anchor="end">32</text>
+<text x="64" y="129" fill="#c9d1d9" xml:space="preserve">    email: <tspan fill="#a5d6ff">"muhyadin@totv.tech"</tspan>,</text>
+<text x="50" y="148" fill="#6e7681" text-anchor="end">33</text>
+<text x="64" y="148" fill="#c9d1d9" xml:space="preserve">    organization: <tspan fill="#a5d6ff">"totv.tech"</tspan>,</text>
+<text x="50" y="167" fill="#6e7681" text-anchor="end">34</text>
+<text x="64" y="167" fill="#c9d1d9" xml:space="preserve">    current_project: <tspan fill="#a5d6ff">"embrr-wat-dev-fest-2025"</tspan>,</text>
+<text x="50" y="186" fill="#6e7681" text-anchor="end">35</text>
+<text x="64" y="186" fill="#c9d1d9" xml:space="preserve">    project_org: <tspan fill="#a5d6ff">"think-outside-the-valley"</tspan>,</text>
+<text x="50" y="205" fill="#6e7681" text-anchor="end">36</text>
+<text x="64" y="205" fill="#c9d1d9" xml:space="preserve">    development_level: <tspan fill="#a5d6ff">"intermediate_to_advanced"</tspan>,</text>
+<text x="50" y="224" fill="#6e7681" text-anchor="end">37</text>
+<text x="64" y="224" fill="#c9d1d9" xml:space="preserve">    primary_languages: [<tspan fill="#a5d6ff">"JavaScript"</tspan>, <tspan fill="#a5d6ff">"Python"</tspan>, <tspan fill="#a5d6ff">"Dart"</tspan>],</text>
+<text x="50" y="243" fill="#6e7681" text-anchor="end">38</text>
+<text x="64" y="243" fill="#c9d1d9" xml:space="preserve">    frameworks: [<tspan fill="#a5d6ff">"React"</tspan>, <tspan fill="#a5d6ff">"Node.js"</tspan>, <tspan fill="#a5d6ff">"Flutter"</tspan>]</text>
+<text x="50" y="262" fill="#6e7681" text-anchor="end">39</text>
+<text x="64" y="262" fill="#c9d1d9" xml:space="preserve">},</text>
+<text x="50" y="281" fill="#6e7681" text-anchor="end">40</text>
+<text x="64" y="281" fill="#c9d1d9" xml:space="preserve">music_automations: {</text>
+<text x="50" y="300" fill="#6e7681" text-anchor="end">41</text>
+<text x="64" y="300" fill="#c9d1d9" xml:space="preserve">    smart_focus_music: { enabled: <tspan fill="#ff7b72">true</tspan> },</text>
+<text x="50" y="319" fill="#6e7681" text-anchor="end">42</text>
+<text x="64" y="319" fill="#c9d1d9" xml:space="preserve">    meeting_music_control: { enabled: <tspan fill="#ff7b72">true</tspan> }</text>
+<text x="50" y="338" fill="#6e7681" text-anchor="end">43</text>
+<text x="64" y="338" fill="#c9d1d9" xml:space="preserve">},</text>
+<text x="50" y="357" fill="#6e7681" text-anchor="end">44</text>
+<text x="64" y="357" fill="#c9d1d9" xml:space="preserve">web_automations: {</text>
+<text x="50" y="376" fill="#6e7681" text-anchor="end">45</text>
+<text x="64" y="376" fill="#c9d1d9" xml:space="preserve">    tab_declutter: { enabled: <tspan fill="#ff7b72">true</tspan> },</text>
 </g></svg>
